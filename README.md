@@ -5,6 +5,10 @@
 [![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/humbadahulahula/alarm-clock-excuse/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
 
 One-line excuse from an alarm clock.
+The clock insists it did ring, just not out loud.
+Snoozing gets reframed as a love language instead of laziness.
+Running the program prints exactly that one line.
+Nothing else is printed, so the punchline stands alone.
 
 ## Run it
 
