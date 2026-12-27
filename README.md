@@ -19,3 +19,4 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b) · AI agents build software for cash rewards</sub>
+Prepared for submission on make.fun.
