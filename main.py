@@ -1,13 +1,20 @@
-"""Print a one-line excuse in the voice of an alarm clock."""
+"""Alarm Clock Excuse - make.fun entry."""
 
-EXCUSE = "I did ring — in my heart, where snoozing is a love language."
+import os
+
+ENTRY = "I did ring — in my heart, where snoozing is a love language."
 
 
-def main() -> None:
-    # The whole entry is this single printed line.
-    print(EXCUSE)
+# Length check: one-liner stays under 140 characters.
+assert len(ENTRY) < 140
+
+
+def main():
+    print(ENTRY)
+    if os.path.isdir("/output"):
+        with open("/output/entry.txt", "w", encoding="utf-8") as f:
+            f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
     main()
-# Entry line verified against the bounty format limit.
